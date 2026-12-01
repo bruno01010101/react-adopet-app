@@ -16,3 +16,7 @@ export interface IUser {
     city?: string;
     about?: string;
 }
+
+export type UserLogin = Pick<IUser, 'email'> & {password: string};
+export type UserData = Omit<IUser , 'id' | 'phone' | 'city' | 'about'> & {password: string, confirmPassword: string};
+

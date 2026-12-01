@@ -1,11 +1,11 @@
 import { createBrowserRouter } from 'react-router';
 import Header from '../components/Header/Header';
 import Footer from '../components/Footer/Footer';
-import NotFound from '../pages/NotFound';
-import Profile from '../pages/Profile';
-import Home from '../pages/Home';
+import NotFound from '../pages/NotFound/index.tsx';
+import Profile from '../pages/Profile/index.tsx';
+import Home from '../pages/Home/index.tsx';
 import Contact from '../pages/Contact';
-import SignInUp from '../pages/SignInUp';
+import SignInUp from '../pages/SignInUp/index.tsx';
 
 const Wrapper = ({ children }) => {
 	return (
