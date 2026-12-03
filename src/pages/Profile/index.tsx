@@ -16,6 +16,7 @@ const Profile = () => {
 
 	useEffect(() => {
 		const user = getUser();
+		if (!user) return;
 		setEditProfile({
 			...user,
 			id: user?.id,

@@ -1,13 +1,14 @@
 import { useState, useEffect, createContext, useContext } from 'react';
+import type { IPet } from '../../types';
+import { fetchData } from '../../utils';
 
-const PetsContext = createContext();
+const PetsContext = createContext<{ pets: IPet[] }>({ pets: [] });
 
-export const PetsProvider = ({ children }) => {
-	const [pets, setPets] = useState([]);
+export const PetsProvider = ({ children }: { children: React.ReactNode }) => {
+	const [pets, setPets] = useState<IPet[]>([]);
 
 	const fetchPets = async () => {
-		const response = await fetch('http://localhost:3001/pets');
-		const data = await response.json();
+		const data = await fetchData<IPet[]>('http://localhost:3001/pets');''
 		setPets(data);
 	};
 

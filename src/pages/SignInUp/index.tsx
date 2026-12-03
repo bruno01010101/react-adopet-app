@@ -1,7 +1,7 @@
 import Button from '../../components/Button/Button';
 import { useNavigate } from 'react-router';
 import Input from '../../components/Input/Input';
-import { useUsers } from '../../contexts/users/users.jsx'; // está reclamando porque ele não foi tipado.
+import { useUsers } from '../../contexts/users/users.js'; // está reclamando porque ele não foi tipado.
 import { type UserLogin, type UserData } from '../../types';
 import { useState } from 'react';
 
@@ -21,7 +21,7 @@ const SignInUp = () => {
 	const navigate = useNavigate();
 
 	const handleLogin = async () => {
-		const user = await login(loginData.email, loginData.password);
+		const user = await login(loginData);
 		if (user) {
 			return navigate('/');
 		}
