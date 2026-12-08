@@ -4,10 +4,10 @@ import Footer from '../components/Footer/Footer';
 import NotFound from '../pages/NotFound/index.tsx';
 import Profile from '../pages/Profile/index.tsx';
 import Home from '../pages/Home/index.tsx';
-import Contact from '../pages/Contact';
+import Contact from '../pages/Contact/index.tsx';
 import SignInUp from '../pages/SignInUp/index.tsx';
 
-const Wrapper = ({ children }) => {
+const Wrapper = ({ children }: {children: React.ReactNode}) => {
 	return (
 		<div className='flex flex-col min-h-screen bg-white'>
 			<Header />
